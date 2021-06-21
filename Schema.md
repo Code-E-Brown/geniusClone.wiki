@@ -1,1 +1,1 @@
-![](https://raw.githubusercontent.com/Code-E-Brown/geniusClone/main/backend/schema/Genius.png)
+![](https://raw.githubusercontent.com/Code-E-Brown/geniusClone/main/backend/schema/Genius%20(1).png)
