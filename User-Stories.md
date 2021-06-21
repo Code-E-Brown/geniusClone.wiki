@@ -25,13 +25,13 @@
   * This information will be added to the public database so others can annotate and comment on the song
 
 # Viewing Songs
-# As a logged in or logged out user, I want to be able to select a song from a list or by search and be directed to the song's page.
+* As a logged in or logged out user, I want to be able to select a song from a list or by search and be directed to the song's page.
 * When I'm on the `/songs/:id` page, I can view the song details and lyrics.
 * I can annotate lyrics, and comment on the song.
 * I can also upvote annotations and comments.
 
 # Updating song
-# As a logged in user and owner of a song, I can edit details about the particular song (title, tag, lyrics, additional info).
+* As a logged in user and owner of a song, I can edit details about the particular song (title, tag, lyrics, additional info).
 
 * Deleting a song
 As a logged in user and owner of a song, I can delete the particular song, to completely remove it from the database including all comments, annotations, etc.
