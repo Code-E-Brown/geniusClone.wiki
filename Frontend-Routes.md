@@ -12,3 +12,8 @@ This page displays a list of songs. When you click in on the song, you'll be dir
 
 # `/songs/add`
 This page displays an add song form, that allows you to add a songs details and lyrics to the database.
+
+# `/tags`
+This page will display a list of tags (genres)
+
+# `tags/:id` this page will display a list of songs that belong to the tag/genre
