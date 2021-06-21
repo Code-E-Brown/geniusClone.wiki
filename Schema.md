@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/Code-E-Brown/geniusClone/main/backend/schema/Genius.png)
