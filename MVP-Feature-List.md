@@ -21,8 +21,6 @@
 # 6. Search
 * Logged in and logged out users can search for artists, songs and tag(genre)
 
-# Production README
-
 # Bonus Features:
 * Clickable articles, that show full stories for users to read.
 * Stories that are associated with artists will be attached to the artist page
